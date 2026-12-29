@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="בת-חן צעירי, מיילדת. ליווי הריון, הכנה אישית לקראת הלידה ואחריה, ועיבוד לידה. אפשר גם מפגש בודד.">
-  <meta name="theme-color" content="#f8f1e7">
+  <meta name="theme-color" content="#ffd3cc">
   <meta property="og:title" content="בת-חן צעירי | מיילדת, ליווי הריון לקראת הלידה ואחריה">
   <meta property="og:description" content="ליווי הריון, הכנה אישית לקראת הלידה ואחריה, ועיבוד לידה.">
   <meta property="og:type" content="website">
@@ -23,18 +23,17 @@
   <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id="ringtone" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#ecd5cf"/>
-        <stop offset=".3" stop-color="#c49a92"/>
-        <stop offset=".55" stop-color="#f4e8dd"/>
-        <stop offset=".8" stop-color="#a47660"/>
-        <stop offset="1" stop-color="#dcb8b0"/>
+        <stop offset="0" stop-color="#ffd0c9"/>
+        <stop offset=".3" stop-color="#ef8f8c"/>
+        <stop offset=".55" stop-color="#ffffff"/>
+        <stop offset=".8" stop-color="#d4566a"/>
+        <stop offset="1" stop-color="#ffb9b0"/>
       </linearGradient>
       <linearGradient id="threadtone" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#dcb8b0"/>
-        <stop offset=".3" stop-color="#a47660"/>
-        <stop offset=".55" stop-color="#c49a92"/>
-        <stop offset=".8" stop-color="#8a5a44"/>
-        <stop offset="1" stop-color="#a9b79b"/>
+        <stop offset="0" stop-color="#f5a19b"/>
+        <stop offset=".35" stop-color="#d4566a"/>
+        <stop offset=".65" stop-color="#e59a56"/>
+        <stop offset="1" stop-color="#5fae7c"/>
       </linearGradient>
     </defs>
   </svg>
@@ -57,53 +56,83 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
+      <span class="deco deco-circle hero-c1" aria-hidden="true"></span>
+      <span class="deco deco-dots hero-d1" aria-hidden="true"></span>
+      <span class="deco deco-circle hero-c2" aria-hidden="true"></span>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <h1 id="hero-title"><span>להגיע מוכנה יותר,</span> <span>בטוחה יותר</span> <span>ויודעת יותר</span></h1>
+          <h1 id="hero-title"><span>להגיע מוכנה יותר,</span> <span>יודעת יותר,</span> <span>בטוחה יותר</span></h1>
           <p class="hero-description">ליווי או מפגש אישי בהריון, לקראת הלידה ואחריה.</p>
           <p class="hero-cred">מוסמכת בעיבודי לידה בשיטת הדיבריפינג של דורית קרייזר</p>
           <a class="text-link" href="#services">מה כולל הליווי?</a>
         </div>
-        <figure class="hero-figure">
-          <img src="batchen.jpg" width="1064" height="1064" alt="בת-חן צעירי מחייכת, עם מטפחת ראש בהירה וחולצה בצבע שמנת" fetchpriority="high">
-          <svg class="hero-ring" viewBox="0 0 400 480" aria-hidden="true" focusable="false">
-            <path pathLength="1" d="M200 392 A192 192 0 0 1 200 8 A192 192 0 0 1 200 392 C200 428 166 440 188 480"/>
-          </svg>
-        </figure>
+        <div class="dial">
+          <figure class="hero-figure">
+            <img src="batchen.jpg" width="1064" height="1064" alt="בת-חן צעירי מחייכת, עם מטפחת ראש בהירה וחולצה בצבע שמנת" fetchpriority="high">
+            <svg class="hero-ring" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+              <circle class="ring-ticks" cx="200" cy="200" r="178" pathLength="40" transform="rotate(-90 200 200)"/>
+              <path class="ring-track" d="M200 8 A192 192 0 0 1 200 392 A192 192 0 0 1 200 8"/>
+              <path class="ring-progress" id="ring-progress" pathLength="1" d="M200 8 A192 192 0 0 1 200 392 A192 192 0 0 1 200 8"/>
+              <circle class="ring-knob" id="ring-knob" cx="200" cy="8" r="10"/>
+            </svg>
+          </figure>
+          <div class="dial-panel">
+            <label class="dial-q" for="dial-range">באיזה שלב את?</label>
+            <input type="range" id="dial-range" min="4" max="41" step="1" value="22" aria-describedby="dial-out">
+            <div class="dial-ends" aria-hidden="true"><span>תחילת ההריון</span><span>אחרי הלידה</span></div>
+            <div class="dial-out" id="dial-out" aria-live="polite">
+              <p class="dial-stage" id="dial-stage">הזיזי את המחוון</p>
+              <p class="dial-text" id="dial-text">ותראי מה מתאים לך עכשיו.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap about-inner">
+        <figure class="about-photo">
+          <span class="deco deco-circle about-c1" aria-hidden="true"></span>
+          <span class="deco deco-dots about-d1" aria-hidden="true"></span>
+          <img src="maternity.jpg" width="880" height="1100" loading="lazy" alt="אישה בהריון מניחה את ידיה על הבטן, באור רך ליד חלון">
+          <span class="deco deco-circle about-c2" aria-hidden="true"></span>
+        </figure>
+        <div class="about-text">
         <h2 class="about-title">נעים להכיר, אני בת-חן</h2>
         <div class="about-copy">
           <p>אני מיילדת, ומלווה נשים בהריון, לקראת הלידה ואחריה.</p>
           <p>העבודה עם נשים בהריון בסיכון מזכירה לי כמה חשוב להבין מה הצוות מסביר, לקבל מקום לשאלות ולהתכונן גם לאפשרות שהתוכנית תשתנה. את הגישה הזאת אני מביאה לליווי, בין שזו הלידה הראשונה שלך ובין שכבר ילדת.</p>
+        </div>
         </div>
       </div>
     </section>
 
     <section id="services" class="services" aria-labelledby="services-title">
       <div class="wrap">
+        <span class="deco deco-dots services-d1" aria-hidden="true"></span>
         <div class="services-intro">
           <h2 id="services-title">במה אפשר להיעזר בי?</h2>
           <p>ארבעה שירותים, לפי השלב שבו את נמצאת.</p>
         </div>
         <ul class="service-list">
           <li class="service service-pregnancy">
+            <span class="service-art art-pregnancy" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><circle cx="32" cy="28" r="15"/><path d="M11 38c9 18 33 18 42 0"/><path class="fill" transform="translate(32 26) scale(1.3333333333333333)" d="M0 4C-7 -1 -4 -6 0 -2.500C4 -6 7 -1 0 4z"/></svg></span>
             <h3>ליווי הריון</h3>
             <p>מקום לשאלות שעולות לאורך ההריון, להבנת מה שהצוות המטפל מסביר ולמה שמעסיק אותך בכל שלב.</p>
           </li>
           <li class="service service-birth">
+            <span class="service-art art-prep" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><rect x="11" y="24" width="42" height="28" rx="9"/><path d="M23 24v-3a9 9 0 0 1 18 0v3"/><path d="M11 36h42"/><path class="fill" transform="translate(32 42) scale(1.1333333333333333)" d="M0 4C-7 -1 -4 -6 0 -2.500C4 -6 7 -1 0 4z"/></svg></span>
             <h3>הכנה לקראת הלידה</h3>
             <p>הכנה אישית ללידה, לך ולמי שילווה אותך: מה קורה בחדר הלידה, כלים להתמודדות ותוכנית לידה שמתאימה לך.</p>
             <a class="text-link" href="#course">מה נעשה בהכנה ללידה?</a>
           </li>
           <li class="service service-after">
+            <span class="service-art art-after" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><circle cx="32" cy="17" r="9"/><path d="M19 31c8-6 18-6 26 0c3 12-3 21-13 26c-10-5-16-14-13-26z"/><path d="M20 34c8 8 16 8 24 0"/><path class="fill" d="M28 17a1.4 1.4 0 1 0 0.1 0zM36 17a1.4 1.4 0 1 0 0.1 0z"/></svg></span>
             <h3>ליווי אחרי הלידה</h3>
             <p>ליווי בתקופה שאחרי הלידה: מקום לשאלות, להתאוששות שלך ולימים הראשונים עם התינוק או התינוקת.</p>
           </li>
           <li class="service service-debrief">
+            <span class="service-art art-debrief" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><path d="M17 11h20a9 9 0 0 1 9 9v6a9 9 0 0 1-9 9h-13l-8 7v-8a9 9 0 0 1-8-9v-5a9 9 0 0 1 9-9z"/><path d="M50 30a8 8 0 0 1 6 8v4a8 8 0 0 1-6 8v6l-7-6h-9a8 8 0 0 1-6-3"/><path class="fill" transform="translate(27 22) scale(1.2)" d="M0 4C-7 -1 -4 -6 0 -2.500C4 -6 7 -1 0 4z"/></svg></span>
             <h3>עיבוד לידה</h3>
             <p>מפגש לעיבוד חוויית הלידה: לעבור יחד על מה שקרה, לשאול את מה שנשאר פתוח ולתת מקום למה שהרגשת.</p>
             <p class="service-cred">בשיטת הדיבריפינג של דורית קרייזר</p>
@@ -185,7 +214,19 @@
 
     <section id="high-risk" class="risk" aria-labelledby="risk-title">
       <div class="wrap risk-inner">
+        <div class="risk-head">
+        <svg class="risk-art" viewBox="0 0 200 260" aria-hidden="true" focusable="false">
+          <circle class="blob" cx="96" cy="150" r="92"/>
+          <circle cx="96" cy="44" r="22"/>
+          <circle cx="121" cy="27" r="10"/>
+          <path d="M110 64C130 92 134 132 126 172C122 202 124 232 128 258"/>
+          <path d="M88 65C78 82 73 98 79 114C50 122 36 150 46 178C54 200 80 207 93 200C91 220 91 240 93 258"/>
+          <path d="M107 100C102 134 86 160 54 166"/>
+          <path d="M118 126C114 162 92 188 62 190"/>
+          <path class="fill" transform="translate(70 148) scale(1.6)" d="M0 4C-7 -1 -4 -6 0 -2.500C4 -6 7 -1 0 4z"/>
+        </svg>
         <h2 id="risk-title">במעקב הריון בסיכון? נכין יחד את השאלות שלך</h2>
+        </div>
         <div class="risk-copy">
           <p>אם את במעקב הריון בסיכון, אפשר להקדיש בליווי זמן למה שמעסיק אותך. נעשה סדר במה שכבר שמעת ונכין שאלות לפגישה הבאה עם הצוות שמכיר את ההריון שלך.</p>
           <p>אפשר למשל לברר על מה כדאי לדבר מראש עם הצוות, ואיך לשתף את המלווה שלך במה שחשוב לך אם תוכנית הלידה תשתנה.</p>
@@ -243,6 +284,8 @@
     </section>
 
     <section id="contact" class="contact" aria-labelledby="contact-title">
+      <span class="deco deco-circle contact-c1" aria-hidden="true"></span>
+      <span class="deco deco-dots contact-d1" aria-hidden="true"></span>
       <div class="wrap contact-inner">
         <div class="contact-copy">
           <h2 id="contact-title">לתיאום מפגש</h2>
@@ -253,11 +296,11 @@
           <fieldset>
             <legend>מה מעניין אותך?</legend>
             <div class="chips">
-              <label class="chip"><input type="checkbox" data-line="מעניין אותי ליווי הריון."><span>ליווי הריון</span></label>
-              <label class="chip"><input type="checkbox" data-line="מעניינת אותי הכנה לקראת הלידה."><span>הכנה ללידה</span></label>
-              <label class="chip"><input type="checkbox" data-line="מעניין אותי ליווי אחרי הלידה."><span>ליווי אחרי הלידה</span></label>
-              <label class="chip"><input type="checkbox" data-line="מעניין אותי עיבוד לידה."><span>עיבוד לידה</span></label>
-              <label class="chip"><input type="checkbox" data-line="אשמח למפגש בודד."><span>מפגש בודד</span></label>
+              <label class="chip"><input type="checkbox" data-service="pregnancy" data-line="מעניין אותי ליווי הריון."><span>ליווי הריון</span></label>
+              <label class="chip"><input type="checkbox" data-service="prep" data-line="מעניינת אותי הכנה לקראת הלידה."><span>הכנה ללידה</span></label>
+              <label class="chip"><input type="checkbox" data-service="after" data-line="מעניין אותי ליווי אחרי הלידה."><span>ליווי אחרי הלידה</span></label>
+              <label class="chip"><input type="checkbox" data-service="debrief" data-line="מעניין אותי עיבוד לידה."><span>עיבוד לידה</span></label>
+              <label class="chip"><input type="checkbox" data-service="solo" data-line="אשמח למפגש בודד."><span>מפגש בודד</span></label>
             </div>
           </fieldset>
           <fieldset>

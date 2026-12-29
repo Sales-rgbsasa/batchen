@@ -347,3 +347,19 @@ h1 { color: #6b3f2c; line-height: 1.05; }
   .brand-name { font-size: 4.2rem; }
   .station-node { font-size: 2.1rem; }
 }
+
+/* softer high-risk panel: pale sage, like the leaves in the logo */
+.risk { background: linear-gradient(160deg, #f7faf3, #eef4e8); box-shadow: inset 0 0 0 1px #dfe9d6; }
+.risk h2 { color: var(--ink); }
+.risk-note { border-top-color: #d5e2cb; color: #5f7361; }
+.risk-art { stroke: #8fae93; }
+.risk-art .blob { fill: #fff; }
+
+/* booking panel in gentle rose gold */
+.contact { background: linear-gradient(150deg, #fbe6dd, #f3cdc0 55%, #ecbcae); color: var(--ink); }
+.contact h2 { color: var(--ink); }
+.contact :focus-visible { outline-color: #a8665a; }
+.contact-c1 { opacity: .45; }
+.contact-d1 { opacity: .6; }
+.composer .button-primary { background: #ad6c5f; color: #fff; }
+.composer .button-primary:hover { background: #975a4e; }

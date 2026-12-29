@@ -15,7 +15,7 @@
   --muted: #6d544c;
   --line: #f6d3ca;
   --green: #2f7a55;
-  --display: "Bellefair", "Frank Ruhl Libre", "David", serif;
+  --display: "Varela Round", "Assistant", "Arial", sans-serif;
   --body: "Assistant", "Heebo", Arial, sans-serif;
   --pad: 22px;
 }
@@ -124,7 +124,7 @@ h1 span { display: block; }
 .station { position: relative; }
 .station p { margin-top: 10px; color: var(--muted); }
 .station-node { position: absolute; z-index: 1; top: -4px; inset-inline-start: -62px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--cream); border: 1.5px solid var(--line); color: var(--muted); font: 400 1.45rem/1 var(--display); padding-top: 2px; transition: background-color .5s, color .5s, border-color .5s, transform .5s; }
-.station.is-reached .station-node { background: var(--brown); border-color: var(--brown); color: var(--cream); transform: scale(1.08); }
+.station.is-reached .station-node { background: #ffd9df; border-color: #f7b3c0; color: var(--brown-deep); transform: scale(1.08); box-shadow: 0 6px 16px -8px rgba(226, 120, 142, .7); }
 .thread { position: absolute; inset-block: 0; inset-inline-start: -8px; width: 56px; height: 100%; pointer-events: none; }
 .thread path { fill: none; stroke-width: 2.5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .thread-base path { stroke: var(--line); stroke-dasharray: 2 7; }
@@ -311,3 +311,39 @@ details p { color: var(--muted); padding: 0 0 20px; padding-inline-end: 28px; }
 }
 .about { overflow: hidden; }
 @media (min-width: 900px) { .hero-c2 { display: none; } }
+
+/* centred header with logo */
+.header-inner { flex-direction: column; flex-wrap: nowrap; align-items: center; justify-content: center; gap: 0; padding-block: 22px 0; }
+.brand { justify-items: center; text-align: center; gap: 4px; }
+.brand-logo { width: 168px; height: 168px; border-radius: 50%; object-fit: cover; margin-bottom: 12px; border: 4px solid #fff; box-shadow: 0 16px 34px -18px rgba(162, 51, 72, .55); }
+.brand-name { font-size: 2.7rem; }
+.brand-role { font-size: 1rem; }
+.nav { flex: 0 0 auto; align-self: stretch; margin-top: 16px; }
+h1 { letter-spacing: -.01em; }
+
+/* mint panel for the high-risk section */
+.risk { background: linear-gradient(150deg, #e3f8ee, #c9f0df 60%, #bdebd6); color: var(--ink); }
+.risk h2 { color: var(--sage-deep); }
+.risk-note { border-top-color: rgba(44, 110, 76, .28); color: var(--sage-deep); }
+.risk :focus-visible { outline-color: var(--sage-deep); }
+.risk-art { stroke: var(--sage-deep); }
+.risk-art .blob { fill: rgba(255, 255, 255, .7); }
+.risk-art .fill { fill: var(--dusty); }
+
+@media (min-width: 900px) {
+  .header-inner { padding-block: 30px 0; }
+  .brand-logo { width: 190px; height: 190px; }
+  .brand-name { font-size: 3.4rem; }
+  .nav { align-self: center; justify-content: center; gap: clamp(26px, 4vw, 56px); margin-top: 18px; border: 0; }
+}
+
+/* handwriting for the name, the main headline and the step numbers */
+.brand-name, h1 { font-family: "Gveret Levin", var(--display); letter-spacing: 0; }
+.brand-name { font-size: 3.3rem; color: #7a4a34; }
+h1 { color: #6b3f2c; line-height: 1.05; }
+.station-node { font-family: "Gveret Levin", var(--display); font-size: 1.7rem; padding-top: 0; }
+.station.is-reached .station-node { color: #7a4a34; }
+@media (min-width: 900px) {
+  .brand-name { font-size: 4.2rem; }
+  .station-node { font-size: 2.1rem; }
+}

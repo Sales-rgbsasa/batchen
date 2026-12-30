@@ -363,3 +363,6 @@ h1 { color: #6b3f2c; line-height: 1.05; }
 .contact-d1 { opacity: .6; }
 .composer .button-primary { background: #ad6c5f; color: #fff; }
 .composer .button-primary:hover { background: #975a4e; }
+
+/* the volunteering lead-in is a sentence now, not a badge */
+.itach-tag { padding: 0; border-radius: 0; background: none; color: var(--brown-deep); font-weight: 600; font-size: 1.02rem; }
